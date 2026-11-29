@@ -1,0 +1,6 @@
+#write a generator tp produce numbers from 1 - 10
+def num():
+    for i in range(1, 11):
+        yield i
+for n in num():
+        print(n)

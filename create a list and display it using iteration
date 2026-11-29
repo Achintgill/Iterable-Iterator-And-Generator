@@ -1,0 +1,5 @@
+#create a list of ages of ten people and display each age using iteration
+age=[4,9,98,55,79,34,63,32,45,21]
+ageit=iter(age)
+for i in ageit:
+    print(i)

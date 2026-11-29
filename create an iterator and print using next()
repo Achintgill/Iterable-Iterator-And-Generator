@@ -1,0 +1,9 @@
+#create an iterator for the dataset [12,15,18,20,25] and print using next()
+
+dataset= [12,15,18,20,25]
+dataset_it = iter(dataset)
+print(next(dataset_it))
+print(next(dataset_it))
+print(next(dataset_it))
+print(next(dataset_it))
+print(next(dataset_it))

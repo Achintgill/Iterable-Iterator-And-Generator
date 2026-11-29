@@ -1,0 +1,9 @@
+#write a generator to generate 5 dample marks and calculate their mean
+def marks():
+    for i in range(5):
+        yield int(input("Enter marks: "))
+        total=0
+    for n in marks():
+        total+=n
+        mean=total/5
+        print("The mean of the marks is: ",mean)

@@ -1,0 +1,8 @@
+def obs():
+    for i in range(10):
+        yield int(input("Enter observation: "))
+obser=list (obs())
+total= sum(obser)
+average=total / 10
+print("Total of the observations: ", total)
+print("Average of the observations: ", average)
